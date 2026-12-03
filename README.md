@@ -12,6 +12,15 @@ It is developed to practice basic Python programming concepts, including loops, 
 
 [Click Here to Run the Project on OnlineGDB](https://onlinegdb.com/StF2O87dYk)
 
+
+## screenshort
+<img width="251" height="420" alt="image" src="https://github.com/user-attachments/assets/5a77e55d-f3c7-4e47-a979-899cb709b518" />
+
+<img width="242" height="329" alt="image" src="https://github.com/user-attachments/assets/997d4176-5b96-41e6-8990-e6df94812a0e" />
+
+
+
+
 ## 🎯 Project Objectives
 
 - Generate different star patterns.
