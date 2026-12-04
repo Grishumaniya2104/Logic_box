@@ -18,6 +18,10 @@ It is developed to practice basic Python programming concepts, including loops, 
 
 <img width="242" height="329" alt="image" src="https://github.com/user-attachments/assets/997d4176-5b96-41e6-8990-e6df94812a0e" />
 
+## explnation video
+
+https://drive.google.com/file/d/1qpAJsL-TKnsZ_AMHPYe271qbQs1Y_x0h/view?usp=sharing
+
 
 
 
